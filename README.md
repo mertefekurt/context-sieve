@@ -1,19 +1,12 @@
 # Context Sieve
 
-<p align="center">
-  <img src="assets/readme-cover.svg" alt="Context Sieve cover" width="100%" />
-</p>
+Find duplicate and near-duplicate chunks before they waste an LLM context window. The repository is intentionally plain: a small command, a visible rule surface, and enough examples to make the behavior inspectable.
 
-Find duplicate and near-duplicate chunks before they waste an LLM context window.
+## A quick look
 
-## Working notes
+![Context Sieve cover](assets/readme-cover.svg)
 
-- quick local checks around context engineering
-- small CI jobs where a readable report is enough
-- review workflows that need deterministic output
-- examples based on `examples/support-chunks.jsonl`
-
-## Install
+## Start here
 
 ```bash
 git clone https://github.com/mertefekurt/context-sieve.git
@@ -23,13 +16,13 @@ source .venv/bin/activate
 python -m pip install -e ".[dev]"
 ```
 
-## Use
+Run:
 
 ```bash
 context-sieve examples/support-chunks.jsonl
 ```
 
-## Files
+## Files with the most context
 
 ```text
 .github/        CI workflow
