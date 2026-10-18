@@ -1,10 +1,21 @@
 # Context Sieve
 
-Find duplicate and near-duplicate chunks before they waste an LLM context window.
-
 ![Context Sieve cover](assets/readme-cover.svg)
 
-## Files worth opening
+Find duplicate and near-duplicate chunks before they waste an LLM context window.
+
+`Python`
+
+## Start here
+
+```bash
+git clone https://github.com/mertefekurt/context-sieve.git
+cd context-sieve
+python -m pip install -e ".[dev]"
+context-sieve examples/support-chunks.jsonl
+```
+
+## Project map
 
 ```text
 .github/        CI workflow
@@ -14,21 +25,8 @@ tests/          test coverage
 .gitignore      project file
 ```
 
-## Shape of the tool
+## Repository
 
-![Workflow diagram](assets/readme-diagram.svg)
+[Open the source on GitHub →](https://github.com/mertefekurt/context-sieve)
 
-## First run
-
-```bash
-git clone https://github.com/mertefekurt/context-sieve.git
-cd context-sieve
-python -m pip install -e ".[dev]"
-context-sieve examples/support-chunks.jsonl
-```
-
-## Design choices
-
-- Designed as a focused model evaluation repo.
-- Keeps setup short.
-- Prioritizes readable output over infrastructure.
+[MIT License](LICENSE)
